@@ -1,0 +1,135 @@
+1
+00:00:02,740 --> 00:00:04,788
+Engeri y'okutandika kompyuta.
+
+2
+00:00:05,980 --> 00:00:07,772
+Mwattu mikwano gyange.
+
+3
+00:00:07,772 --> 00:00:11,100
+Okukola ku kompyuta, olina okutandika kompyuta.
+
+4
+00:00:11,272 --> 00:00:14,941
+Okutandika kompyuta, olina okugoberera emitendera egimu.
+
+5
+00:00:16,372 --> 00:00:17,652
+Emitendera 1.
+
+6
+00:00:17,652 --> 00:00:20,212
+Kozesa akabuto k'amasannyalaze ag'enkizo.
+
+7
+00:00:21,692 --> 00:00:23,228
+Ekitundu 2.
+
+8
+00:00:23,228 --> 00:00:25,020
+Kuba ku button ya UPS.
+
+9
+00:00:26,628 --> 00:00:28,164
+Emitendera 3.
+
+10
+00:00:28,164 --> 00:00:30,724
+Kuba ku buto bw'amasannyalaze obwa CPU.
+
+11
+00:00:32,764 --> 00:00:34,385
+Emitendera 4.
+
+12
+00:00:34,385 --> 00:00:37,713
+Kuba ku butonni bwa monitor olindirire okumala akaseera.
+
+13
+00:00:39,145 --> 00:00:42,388
+Ojja kusanga ekifaananyi eky'okwaniriza kya Windows.
+
+14
+00:00:43,465 --> 00:00:46,537
+Windows ye nkola ya kompyuta.
+
+15
+00:00:46,537 --> 00:00:49,182
+Kye kintu ekikozesebwa mu ngeri ennyangu.
+
+16
+00:00:49,217 --> 00:00:53,996
+Ekifaananyi ekisooka okujja ng'otandiseeko kompyuta kimanyiddwa nga desktop.
+
+17
+00:00:55,177 --> 00:01:00,468
+Ekifaananyi ekikulu kiriko ebifaananyi ebitonotono bingi, ebimanyiddwa nga icons.
+
+18
+00:01:00,577 --> 00:01:04,758
+Akatundu akatono, wansi ku kompyuta kayitibwa task bar.
+
+19
+00:01:06,377 --> 00:01:08,510
+Engeri y'okuzikiza kompyuta.
+
+20
+00:01:09,817 --> 00:01:14,425
+Oluvannyuma lw'omulimu gwo okuggwa, bulijjo olina okuzikiza kompyuta.
+
+21
+00:01:15,737 --> 00:01:17,614
+Ekitundu 1.
+
+22
+00:01:17,614 --> 00:01:19,491
+Kuba ku buton ey'okutandika.
+
+23
+00:01:20,814 --> 00:01:22,777
+Emitendera 2.
+
+24
+00:01:22,777 --> 00:01:24,654
+Kuba ku buto bw'amasannyalaze.
+
+25
+00:01:25,617 --> 00:01:27,068
+Ekitundu 3.
+
+26
+00:01:27,068 --> 00:01:34,492
+Kuba ku kintu ekiggyako kompyuta, era olindirire okumala akaseera, okutuusa ng'ekyuma kyennyini kiggaddewo.
+
+27
+00:01:35,492 --> 00:01:37,028
+Emitendera 4.
+
+28
+00:01:37,492 --> 00:01:40,052
+Oluvannyuma zikiza akabuto ka monitor.
+
+29
+00:01:40,812 --> 00:01:42,348
+Emitendera 5.
+
+30
+00:01:42,348 --> 00:01:44,908
+Zikiza akabuto ka UPS.
+
+31
+00:01:45,468 --> 00:01:47,431
+Emitendera 6.
+
+32
+00:01:47,431 --> 00:01:50,076
+Zikiza akabuto k'amasannyalaze ag'enkizo.
+
+33
+00:01:51,231 --> 00:01:56,522
+Okuzikiza akabuto k'amasannyalaze amakulu butereevu, nga tonnakumya kompyuta.
+
+34
+00:01:56,522 --> 00:01:58,485
+kuyinza okukosa kompyuta.

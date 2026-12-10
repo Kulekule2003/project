@@ -1,0 +1,191 @@
+1
+00:00:00,000 --> 00:00:01,800
+Let's get started.
+
+2
+00:00:01,800 --> 00:00:06,200
+So now let's begin by understanding the task bar.
+
+3
+00:00:06,200 --> 00:00:12,800
+Now as we saw in our previous video, the task bar is this bar that runs along the bottom of our screen here.
+
+4
+00:00:12,800 --> 00:00:13,960
+What's its purpose?
+
+5
+00:00:13,960 --> 00:00:17,720
+Well essentially it acts like the control center to our computer.
+
+6
+00:00:17,720 --> 00:00:19,200
+Let's dig into it.
+
+7
+00:00:19,200 --> 00:00:21,600
+On the left we see the start menu.
+
+8
+00:00:21,600 --> 00:00:23,480
+If we left click that,
+
+9
+00:00:23,480 --> 00:00:25,520
+we see a number of different options here.
+
+10
+00:00:25,520 --> 00:00:27,880
+But let's focus only on one
+
+11
+00:00:27,880 --> 00:00:28,920
+area
+
+12
+00:00:28,920 --> 00:00:29,920
+and that's here.
+
+13
+00:00:29,920 --> 00:00:31,240
+The power button.
+
+14
+00:00:31,240 --> 00:00:35,720
+So let's say that you would like to completely turn your computer off.
+
+15
+00:00:35,720 --> 00:00:39,680
+If you click this button with the left mouse button,
+
+16
+00:00:39,680 --> 00:00:42,480
+then if you click shut down,
+
+17
+00:00:42,480 --> 00:00:45,920
+then that turns your computer completely off.
+
+18
+00:00:45,920 --> 00:00:49,520
+These other three options are things that we'll learn about in the future, but for now,
+
+19
+00:00:49,520 --> 00:00:50,400
+shut down.
+
+20
+00:00:50,400 --> 00:00:52,080
+Turn your computer off.
+
+21
+00:00:52,080 --> 00:00:53,920
+Very important to know.
+
+22
+00:00:53,920 --> 00:00:55,520
+So that's the start menu.
+
+23
+00:00:55,520 --> 00:00:56,840
+To the right of that,
+
+24
+00:00:56,840 --> 00:00:59,880
+the search box, we used this a lot in our previous video.
+
+25
+00:00:59,960 --> 00:01:02,880
+But essentially this is where we search for things.
+
+26
+00:01:02,880 --> 00:01:06,840
+Now this icon to the right of the search box, this guy,
+
+27
+00:01:06,840 --> 00:01:08,720
+we're going to talk about him in the future.
+
+28
+00:01:08,720 --> 00:01:13,120
+But let's focus on these next three icons.
+
+29
+00:01:13,120 --> 00:01:16,440
+These two are two that I use just for this video.
+
+30
+00:01:16,440 --> 00:01:19,360
+But these three are three that you'll probably see.
+
+31
+00:01:19,360 --> 00:01:20,600
+What are they?
+
+32
+00:01:20,600 --> 00:01:25,400
+Essentially they are items that have been pinned to the task bar.
+
+33
+00:01:25,400 --> 00:01:27,280
+Now what does that mean?
+
+34
+00:01:27,320 --> 00:01:32,680
+Let's say that there's an app that you use a lot, say Notepad.
+
+35
+00:01:32,680 --> 00:01:35,760
+Now from the last video, in order to get to Notepad,
+
+36
+00:01:35,760 --> 00:01:38,040
+we had to type it out in the search box.
+
+37
+00:01:38,040 --> 00:01:40,320
+We had to find it here, left click it,
+
+38
+00:01:40,320 --> 00:01:43,160
+and that's what would open Notepad.
+
+39
+00:01:43,160 --> 00:01:44,880
+But there's an easier way.
+
+40
+00:01:44,880 --> 00:01:47,240
+So let's search for Notepad again.
+
+41
+00:01:47,240 --> 00:01:52,440
+And this time, if we hover over it and we right click it,
+
+42
+00:01:52,440 --> 00:01:56,480
+then we can put this option to work.
+
+43
+00:01:56,480 --> 00:02:00,360
+Pin to task bar, left click it.
+
+44
+00:02:00,360 --> 00:02:03,240
+And now you'll see that on your task bar,
+
+45
+00:02:03,240 --> 00:02:07,280
+the Notepad icon is now there all the time.
+
+46
+00:02:07,280 --> 00:02:09,600
+All you have to do is left click it,
+
+47
+00:02:09,600 --> 00:02:11,840
+and Notepad opens up for you.
+
+48
+00:02:11,840 --> 00:02:16,000
+So now that you understand the task bar a bit better,

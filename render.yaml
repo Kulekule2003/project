@@ -26,6 +26,8 @@ services:
         value: local
       - key: ALLOW_LOCAL_MEDIA_IN_PRODUCTION
         value: "true"
+      - key: CLOUDFLARE_R2_PUBLIC_BASE_URL
+        value: https://pub-735aa787016c48c6ae2320879efeac28.r2.dev
       - key: BILLING_MODE
         value: manual
       - key: EMAIL_DELIVERY_MODE
@@ -40,7 +42,3 @@ services:
         sync: false
       - key: DEMO_PASSWORD
         sync: false
-      - key: GEMINI_API_KEY
-        sync: false
-      - key: TRANSCRIPTION_PROVIDER
-        value: gemini

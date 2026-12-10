@@ -1,0 +1,238 @@
+{
+  "course": "Digital Foundations",
+  "module": "Computer Fundamentals",
+  "lessons": [
+    {
+      "key": "computer-fundamentals.intro",
+      "folder": "intro computer fundamentals",
+      "title": "Computer Fundamentals: Introduction",
+      "description": "Watch this computer fundamentals lesson, read the captions in your language, and practise the steps.",
+      "files": [
+        {
+          "language": "ach",
+          "sourceLanguageFolder": "ach",
+          "filename": "dubbed_slow_ach.mp4",
+          "storageKey": "videos/intro computer fundamentals/ach/dubbed_slow_ach.mp4"
+        },
+        {
+          "language": "en",
+          "sourceLanguageFolder": "eng",
+          "filename": "tech-trail-one.mp4",
+          "storageKey": "videos/intro computer fundamentals/eng/tech-trail-one.mp4"
+        },
+        {
+          "language": "lg",
+          "sourceLanguageFolder": "lug",
+          "filename": "dubbed_slow_lug.mp4",
+          "storageKey": "videos/intro computer fundamentals/lug/dubbed_slow_lug.mp4"
+        },
+        {
+          "language": "nyn",
+          "sourceLanguageFolder": "nyn",
+          "filename": "dubbed_slow_nyn.mp4",
+          "storageKey": "videos/intro computer fundamentals/nyn/dubbed_slow_nyn.mp4"
+        }
+      ]
+    },
+    {
+      "key": "computer-fundamentals.part-one",
+      "folder": "part one computer fundamentals",
+      "title": "Computer Fundamentals: Part 1",
+      "description": "Watch this computer fundamentals lesson, read the captions in your language, and practise the steps.",
+      "files": [
+        {
+          "language": "ach",
+          "sourceLanguageFolder": "ach",
+          "filename": "dubbed_slow_ach.mp4",
+          "storageKey": "videos/part one computer fundamentals/ach/dubbed_slow_ach.mp4"
+        },
+        {
+          "language": "en",
+          "sourceLanguageFolder": "eng",
+          "filename": "journey 4.mp4",
+          "storageKey": "videos/part one computer fundamentals/eng/journey 4.mp4"
+        },
+        {
+          "language": "lg",
+          "sourceLanguageFolder": "lug",
+          "filename": "dubbed_slow_lug.mp4",
+          "storageKey": "videos/part one computer fundamentals/lug/dubbed_slow_lug.mp4"
+        },
+        {
+          "language": "nyn",
+          "sourceLanguageFolder": "nyn",
+          "filename": "dubbed_slow_nyn.mp4",
+          "storageKey": "videos/part one computer fundamentals/nyn/dubbed_slow_nyn.mp4"
+        }
+      ]
+    },
+    {
+      "key": "computer-fundamentals.part-two",
+      "folder": "part two computer fundamentals",
+      "title": "Computer Fundamentals: Part 2",
+      "description": "Watch this computer fundamentals lesson, read the captions in your language, and practise the steps.",
+      "files": [
+        {
+          "language": "ach",
+          "sourceLanguageFolder": "ach",
+          "filename": "dubbed_slow_ach.mp4",
+          "storageKey": "videos/part two computer fundamentals/ach/dubbed_slow_ach.mp4"
+        },
+        {
+          "language": "en",
+          "sourceLanguageFolder": "eng",
+          "filename": "trail_actual_2.mp4",
+          "storageKey": "videos/part two computer fundamentals/eng/trail_actual_2.mp4"
+        },
+        {
+          "language": "nyn",
+          "sourceLanguageFolder": "nyn",
+          "filename": "dubbed_slow_nyn.mp4",
+          "storageKey": "videos/part two computer fundamentals/nyn/dubbed_slow_nyn.mp4"
+        }
+      ]
+    },
+    {
+      "key": "computer-fundamentals.part-three",
+      "folder": "part three computer fundamentals",
+      "title": "Computer Fundamentals: Part 3",
+      "description": "Watch this computer fundamentals lesson, read the captions in your language, and practise the steps.",
+      "files": [
+        {
+          "language": "ach",
+          "sourceLanguageFolder": "ach",
+          "filename": "dubbed_slow_ach.mp4",
+          "storageKey": "videos/part three computer fundamentals/ach/dubbed_slow_ach.mp4"
+        },
+        {
+          "language": "en",
+          "sourceLanguageFolder": "eng",
+          "filename": "tech-trail-2.mp4",
+          "storageKey": "videos/part three computer fundamentals/eng/tech-trail-2.mp4"
+        },
+        {
+          "language": "lg",
+          "sourceLanguageFolder": "lug",
+          "filename": "dubbed_slow_lug.mp4",
+          "storageKey": "videos/part three computer fundamentals/lug/dubbed_slow_lug.mp4"
+        },
+        {
+          "language": "nyn",
+          "sourceLanguageFolder": "nyn",
+          "filename": "dubbed_slow_nyn.mp4",
+          "storageKey": "videos/part three computer fundamentals/nyn/dubbed_slow_nyn.mp4"
+        }
+      ]
+    },
+    {
+      "key": "computer-fundamentals.part-four",
+      "folder": "part four computer fundamentals",
+      "title": "Computer Fundamentals: Part 4",
+      "description": "Watch this computer fundamentals lesson, read the captions in your language, and practise the steps.",
+      "files": [
+        {
+          "language": "ach",
+          "sourceLanguageFolder": "ach",
+          "filename": "dubbed_slow_ach.mp4",
+          "storageKey": "videos/part four computer fundamentals/ach/dubbed_slow_ach.mp4"
+        },
+        {
+          "language": "en",
+          "sourceLanguageFolder": "eng",
+          "filename": "trail_actula_4.mp4",
+          "storageKey": "videos/part four computer fundamentals/eng/trail_actula_4.mp4"
+        }
+      ]
+    },
+    {
+      "key": "computer-fundamentals.part-five",
+      "folder": "part five computer fundamentals",
+      "title": "Computer Fundamentals: Part 5",
+      "description": "Watch this computer fundamentals lesson, read the captions in your language, and practise the steps.",
+      "files": [
+        {
+          "language": "ach",
+          "sourceLanguageFolder": "ach",
+          "filename": "dubbed_slow_ach.mp4",
+          "storageKey": "videos/part five computer fundamentals/ach/dubbed_slow_ach.mp4"
+        },
+        {
+          "language": "en",
+          "sourceLanguageFolder": "eng",
+          "filename": "journey 3.mp4",
+          "storageKey": "videos/part five computer fundamentals/eng/journey 3.mp4"
+        },
+        {
+          "language": "lg",
+          "sourceLanguageFolder": "lug",
+          "filename": "dubbed_slow_lug.mp4",
+          "storageKey": "videos/part five computer fundamentals/lug/dubbed_slow_lug.mp4"
+        },
+        {
+          "language": "nyn",
+          "sourceLanguageFolder": "nyn",
+          "filename": "dubbed_slow_nyn.mp4",
+          "storageKey": "videos/part five computer fundamentals/nyn/dubbed_slow_nyn.mp4"
+        }
+      ]
+    },
+    {
+      "key": "computer-fundamentals.part-six",
+      "folder": "part six computer fundamentals",
+      "title": "Computer Fundamentals: Part 6",
+      "description": "Watch this computer fundamentals lesson, read the captions in your language, and practise the steps.",
+      "files": [
+        {
+          "language": "ach",
+          "sourceLanguageFolder": "ach",
+          "filename": "dubbed_slow_ach.mp4",
+          "storageKey": "videos/part six computer fundamentals/ach/dubbed_slow_ach.mp4"
+        },
+        {
+          "language": "en",
+          "sourceLanguageFolder": "eng",
+          "filename": "trail_actual_6.mp4",
+          "storageKey": "videos/part six computer fundamentals/eng/trail_actual_6.mp4"
+        },
+        {
+          "language": "nyn",
+          "sourceLanguageFolder": "nyn",
+          "filename": "dubbed_slow_nyn.mp4",
+          "storageKey": "videos/part six computer fundamentals/nyn/dubbed_slow_nyn.mp4"
+        }
+      ]
+    },
+    {
+      "key": "foundations.video-start-and-shut-down",
+      "folder": "STARTING AND SHUTTING DOWN A COMPUTER __ BASIC COMPUTER __ C_2eb32a3217",
+      "title": "Starting and shutting down a computer",
+      "description": "Watch this computer fundamentals lesson, read the captions in your language, and practise the steps.",
+      "files": [
+        {
+          "language": "ach",
+          "sourceLanguageFolder": "ach",
+          "filename": "dubbed_slow_ach.mp4",
+          "storageKey": "videos/STARTING AND SHUTTING DOWN A COMPUTER __ BASIC COMPUTER __ C_2eb32a3217/ach/dubbed_slow_ach.mp4"
+        },
+        {
+          "language": "en",
+          "sourceLanguageFolder": "eng",
+          "filename": "STARTING AND SHUTTING DOWN A COMPUTER __ BASIC COMPUTER __ COMPUTER FUNDAMENTALS.mp4",
+          "storageKey": "videos/STARTING AND SHUTTING DOWN A COMPUTER __ BASIC COMPUTER __ C_2eb32a3217/eng/STARTING AND SHUTTING DOWN A COMPUTER __ BASIC COMPUTER __ COMPUTER FUNDAMENTALS.mp4"
+        },
+        {
+          "language": "lg",
+          "sourceLanguageFolder": "lug",
+          "filename": "dubbed_slow_lug.mp4",
+          "storageKey": "videos/STARTING AND SHUTTING DOWN A COMPUTER __ BASIC COMPUTER __ C_2eb32a3217/lug/dubbed_slow_lug.mp4"
+        },
+        {
+          "language": "nyn",
+          "sourceLanguageFolder": "nyn",
+          "filename": "dubbed_slow_nyn.mp4",
+          "storageKey": "videos/STARTING AND SHUTTING DOWN A COMPUTER __ BASIC COMPUTER __ C_2eb32a3217/nyn/dubbed_slow_nyn.mp4"
+        }
+      ]
+    }
+  ]
+}

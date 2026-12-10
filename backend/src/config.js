@@ -20,6 +20,20 @@ function nonNegativeInteger(value, name) {
   return parsed;
 }
 
+function publicHttpsBaseUrl(value, name) {
+  if (!value) return "";
+  let parsed;
+  try {
+    parsed = new URL(value);
+  } catch {
+    throw new Error(`${name} must be a valid HTTPS URL.`);
+  }
+  if (parsed.protocol !== "https:" || parsed.username || parsed.password || parsed.search || parsed.hash) {
+    throw new Error(`${name} must be a clean HTTPS URL without credentials, query, or fragment.`);
+  }
+  return parsed.href.replace(/\/+$/, "");
+}
+
 // Local Whisper needs Python and a few GB of memory, so on a hosted server
 // with a Gemini key we send the video to Gemini instead.
 function transcriptionProvider(env, nodeEnv) {
@@ -50,6 +64,10 @@ export function loadConfig(env = process.env) {
     azureStorageAccountUrl: env.AZURE_STORAGE_ACCOUNT_URL || "",
     azureStorageAccountName: env.AZURE_STORAGE_ACCOUNT_NAME || "",
     azureStorageContainer: env.AZURE_STORAGE_CONTAINER || "",
+    cloudflareR2PublicBaseUrl: publicHttpsBaseUrl(
+      (env.CLOUDFLARE_R2_PUBLIC_BASE_URL || "").trim(),
+      "CLOUDFLARE_R2_PUBLIC_BASE_URL",
+    ),
     trustProxyHops: nonNegativeInteger(env.TRUST_PROXY_HOPS || "0", "TRUST_PROXY_HOPS"),
     emailDeliveryMode: env.EMAIL_DELIVERY_MODE || (nodeEnv === "production" ? "smtp" : "local"),
     smtpHost: env.SMTP_EMAIL_HOST || "",

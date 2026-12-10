@@ -1,0 +1,191 @@
+1
+00:00:00,000 --> 00:00:00,939
+Ka tutandike.
+
+2
+00:00:01,800 --> 00:00:05,640
+Hati reka tutandike turikwetegyereza akabokisi k'emirimo.
+
+3
+00:00:06,200 --> 00:00:14,819
+Hati nk'oku twareebire omu vidiyo yaitu eya ira, akabokisi k'emirimo nikaba akabokisi akarikutambura ahansi y'ekirahuri kyaitu aha.
+
+4
+00:00:14,819 --> 00:00:16,952
+Ekigyendererwa kyayo niki?
+
+5
+00:00:16,952 --> 00:00:22,072
+Kwonka omu mazima nikikora nk'omwanya gw'okutegyeka kompyuta yaitu.
+
+6
+00:00:22,072 --> 00:00:24,120
+Reka tushwijume omuri kyo.
+
+7
+00:00:24,120 --> 00:00:27,107
+Aha bumosho nitureeba entandikwa ya menu.
+
+8
+00:00:27,107 --> 00:00:28,984
+Ku twakuba tukakwata aha,
+
+9
+00:00:28,987 --> 00:00:32,742
+turareeba omuhendo gw'ebintu ebitarikushushana aha.
+
+10
+00:00:32,742 --> 00:00:34,961
+Kwonka ka tuta omutima aha kimwe
+
+11
+00:00:35,102 --> 00:00:35,870
+omwanya
+
+12
+00:00:36,142 --> 00:00:37,678
+kandi ekyo kiri aha.
+
+13
+00:00:37,678 --> 00:00:39,811
+Akabuto k'okuhindura amashanyarazi.
+
+14
+00:00:39,811 --> 00:00:44,760
+Reka tugire ngu nooyenda kuhindura kompyuta yaawe omu bwijwire.
+
+15
+00:00:44,760 --> 00:00:49,112
+Waakuba oine okuteera akabuto aka n'omukono gwa bumosho,
+
+16
+00:00:49,112 --> 00:00:51,160
+bwanyima waaba nookwata aha kushazamu,
+
+17
+00:00:51,912 --> 00:00:55,752
+ekyo nikihindura kompyuta yaawe erikuzima kimwe.
+
+18
+00:00:55,752 --> 00:01:01,896
+Ebindi bintu ebishatu ebi n'ebintu ebi turaija kwega omu biro bya nyensya, kwonka hati,
+
+19
+00:01:01,896 --> 00:01:02,749
+kukinga.
+
+20
+00:01:02,776 --> 00:01:04,312
+Zimya kompyuta yaawe.
+
+21
+00:01:04,456 --> 00:01:06,589
+Nikikuru munonga kumanya.
+
+22
+00:01:06,589 --> 00:01:09,149
+N'ahabw'ekyo nikwo okutandika kwa menu.
+
+23
+00:01:09,149 --> 00:01:10,173
+Aha buryo bw'ekyo,
+
+24
+00:01:10,469 --> 00:01:16,442
+akabokisi k'okuronda, tukakakoresa munonga omu vidiyo yaitu ey'enyima.
+
+25
+00:01:16,522 --> 00:01:20,789
+Kwonka omu mazima ogu nigwo muringo ogu turikuronda ebintu.
+
+26
+00:01:20,789 --> 00:01:26,080
+Hati akamanyiso aka aha buryo bw'akabokisi k'okuronda, omushaija ogu,
+
+27
+00:01:26,080 --> 00:01:28,384
+Nitwija kugamba ahariwe omu biro by'omumaisho.
+
+28
+00:01:28,384 --> 00:01:33,419
+Kwonka ka tuta omutima aha bishushani ebi ebirikukurataho bishatu.
+
+29
+00:01:33,419 --> 00:01:37,515
+Ebi bibiri n'ebi ndikukoresa ahabwa vidiyo egi yonka.
+
+30
+00:01:37,515 --> 00:01:40,843
+Kwonka ebi bishatu nibyo ebirikubaasa kureebwa.
+
+31
+00:01:40,843 --> 00:01:41,696
+Nibi n'enki?
+
+32
+00:01:42,083 --> 00:01:46,947
+Okukira munonga n'ebintu ebirikuba byateirwe aha bar ya puroguraamu.
+
+33
+00:01:46,947 --> 00:01:49,251
+Hati ekyo nikimanyisa ki?
+
+34
+00:01:49,291 --> 00:01:54,838
+Ka tugire ngu hariho app ei orakoresa munonga, nk'ekyokureeberaho Notepad.
+
+35
+00:01:54,838 --> 00:02:00,555
+Hati kuruga omu vidiyo eyahererukireyo, okubaasa kuhika ahari Notepad,
+
+36
+00:02:00,555 --> 00:02:04,736
+Tukaba twine kukihandiika omu kabokisi k'okuronda.
+
+37
+00:02:04,736 --> 00:02:09,685
+Tukaba twine kugishanga aha, tukagikwata,
+
+38
+00:02:09,685 --> 00:02:13,269
+kandi ekyo nikyo kyabaire nikiza kwigura Notepad.
+
+39
+00:02:13,269 --> 00:02:15,744
+Kwonka hariho omuringo ogworobi.
+
+40
+00:02:15,744 --> 00:02:18,731
+N'ahabw'ekyo ka tugaruke turonde Notepad.
+
+41
+00:02:18,731 --> 00:02:25,216
+Kandi omurundi ogu, twaba tukigumireho kandi tukakikwata aha buryo,
+
+42
+00:02:25,216 --> 00:02:28,715
+reero nitubaasa kuta omuringo ogu omunkora.
+
+43
+00:02:29,256 --> 00:02:32,243
+Kwata aha bbaara y'emirimo, okikwatire omu kusha.
+
+44
+00:02:33,136 --> 00:02:36,805
+Kandi hati noija kureeba ekyo aha task bar yaawe,
+
+45
+00:02:36,805 --> 00:02:40,474
+akamanyiso ka notepad hati kariho obwire bwona.
+
+46
+00:02:40,845 --> 00:02:42,978
+Eki orikubaasa kukora n'okukikwataho,
+
+47
+00:02:43,165 --> 00:02:45,213
+kandi Notepad neekwigurira.
+
+48
+00:02:45,405 --> 00:02:49,245
+Hati obu orikwetegyereza omurimo bar ahaiguru kakye,

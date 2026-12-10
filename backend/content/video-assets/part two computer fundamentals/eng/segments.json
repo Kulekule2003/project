@@ -1,0 +1,218 @@
+[
+  {
+    "id": 0,
+    "start": 0.0,
+    "end": 4.0,
+    "source_text": "Now that you understand the task bar a bit better,"
+  },
+  {
+    "id": 1,
+    "start": 4.0,
+    "end": 9.52,
+    "source_text": "next let's talk about how to manage these open apps or windows that you have."
+  },
+  {
+    "id": 2,
+    "start": 9.52,
+    "end": 14.72,
+    "source_text": "So for instance, let's say that you've pinned notepad to the bottom of your task bar"
+  },
+  {
+    "id": 3,
+    "start": 14.72,
+    "end": 19.52,
+    "source_text": "and you left click it, you've opened it. Now what options do you have"
+  },
+  {
+    "id": 4,
+    "start": 19.52,
+    "end": 23.6,
+    "source_text": "in managing this screen here? Well if we look in the upper right hand corner"
+  },
+  {
+    "id": 5,
+    "start": 23.6,
+    "end": 28.56,
+    "source_text": "we have a few options. This icon here that looks like the dash"
+  },
+  {
+    "id": 6,
+    "start": 28.56,
+    "end": 32.0,
+    "source_text": "is the minimize button. If we left click that"
+  },
+  {
+    "id": 7,
+    "start": 32.0,
+    "end": 35.84,
+    "source_text": "then essentially what that does is it does not close out notepad"
+  },
+  {
+    "id": 8,
+    "start": 35.84,
+    "end": 41.28,
+    "source_text": "but essentially puts it in the background. Now if we open it again"
+  },
+  {
+    "id": 9,
+    "start": 41.28,
+    "end": 45.52,
+    "source_text": "it's back. Now let's say that we want to make this"
+  },
+  {
+    "id": 10,
+    "start": 45.52,
+    "end": 49.84,
+    "source_text": "window fill the entire screen. Make it bigger that's where this next icon"
+  },
+  {
+    "id": 11,
+    "start": 49.84,
+    "end": 53.44,
+    "source_text": "comes in. This is the maximize button. We left click that"
+  },
+  {
+    "id": 12,
+    "start": 53.44,
+    "end": 58.0,
+    "source_text": "and now notepad fills the entire screen. If we want it to return back to where it"
+  },
+  {
+    "id": 13,
+    "start": 58.0,
+    "end": 62.56,
+    "source_text": "was, just hit the icon again and there you go."
+  },
+  {
+    "id": 14,
+    "start": 62.56,
+    "end": 66.4,
+    "source_text": "Now let's say that we're completely finished with our note in"
+  },
+  {
+    "id": 15,
+    "start": 66.4,
+    "end": 70.72,
+    "source_text": "notepad. That is where the X comes into play."
+  },
+  {
+    "id": 16,
+    "start": 70.72,
+    "end": 74.48,
+    "source_text": "If we left click that, that completely closes notepad."
+  },
+  {
+    "id": 17,
+    "start": 74.48,
+    "end": 78.88,
+    "source_text": "Now it's good to note at this point that in a lot of applications or programs"
+  },
+  {
+    "id": 18,
+    "start": 78.88,
+    "end": 82.16,
+    "source_text": "it will ask you if you want to save your progress"
+  },
+  {
+    "id": 19,
+    "start": 82.16,
+    "end": 86.4,
+    "source_text": "first before closing. It is always wise to do so"
+  },
+  {
+    "id": 20,
+    "start": 86.4,
+    "end": 89.52,
+    "source_text": "but that's something that we'll talk about in future videos"
+  },
+  {
+    "id": 21,
+    "start": 89.52,
+    "end": 94.48,
+    "source_text": "but for now with notepad we can easily click the left mouse button"
+  },
+  {
+    "id": 22,
+    "start": 94.48,
+    "end": 99.12,
+    "source_text": "and exit out of notepad. So now that you've got windows under control"
+  },
+  {
+    "id": 23,
+    "start": 99.12,
+    "end": 102.96,
+    "source_text": "let's uncover a hidden skill that gives you even more control."
+  },
+  {
+    "id": 24,
+    "start": 102.96,
+    "end": 107.44,
+    "source_text": "The right click menu. If you go to your desktop here in this open area"
+  },
+  {
+    "id": 25,
+    "start": 107.44,
+    "end": 111.68,
+    "source_text": "and then you click the right mouse button it opens up the right click"
+  },
+  {
+    "id": 26,
+    "start": 111.68,
+    "end": 115.92,
+    "source_text": "menu. First let's say that you wanted to make these"
+  },
+  {
+    "id": 27,
+    "start": 115.92,
+    "end": 119.84,
+    "source_text": "icons on your desktop. Maybe a bit bigger. They're hard to see"
+  },
+  {
+    "id": 28,
+    "start": 119.84,
+    "end": 124.08,
+    "source_text": "so that's where if you hover over view and then"
+  },
+  {
+    "id": 29,
+    "start": 124.08,
+    "end": 131.36,
+    "source_text": "carefully hover over to the next box we can left click on large icons"
+  },
+  {
+    "id": 30,
+    "start": 131.36,
+    "end": 135.44,
+    "source_text": "and now the icons are much bigger. It's easier to see."
+  },
+  {
+    "id": 31,
+    "start": 135.44,
+    "end": 140.24,
+    "source_text": "Or let's say that we want to put something new on the desktop. Say a new"
+  },
+  {
+    "id": 32,
+    "start": 140.24,
+    "end": 144.88,
+    "source_text": "folder. We can do that from the right menu too. If we right click"
+  },
+  {
+    "id": 33,
+    "start": 144.88,
+    "end": 151.28,
+    "source_text": "then hover down to new hover over. Let's left click on folder."
+  },
+  {
+    "id": 34,
+    "start": 151.28,
+    "end": 155.68,
+    "source_text": "So now all from the right menu we've added a new folder"
+  },
+  {
+    "id": 35,
+    "start": 155.68,
+    "end": 164.4,
+    "source_text": "to the desktop."
+  }
+]

@@ -1,0 +1,107 @@
+1
+00:00:06,320 --> 00:00:18,608
+Hi, ndi Ryan omuhabuzi waawe aha muhanda gw'ebya tekinorogye ku kompyuta zirikukureetera kwehurira nk'otarikubaasa nari okuhwa amaani
+
+2
+00:00:19,448 --> 00:00:21,837
+Nyabura we manya ngu tori wenka
+
+3
+00:00:22,477 --> 00:00:29,901
+Waaba nootandika omurimo musya orikugyezaho kukora ori omuka nainga waaba nooyenda kweyikiririzamu
+
+4
+00:00:30,141 --> 00:00:35,944
+Vidiyo egi neija kukutambuza omu mitendera mukaaga y'okukoresa kompyuta
+
+5
+00:00:36,464 --> 00:00:39,877
+Reka twatware emitendera egyo ey'okubanza hamwe
+
+6
+00:00:40,597 --> 00:00:44,949
+N'ahabw'ekyo, eki nikyo kigyendererwa kyaitu ky'okubanza
+
+7
+00:00:44,949 --> 00:00:55,530
+Otakakwatsire kompyuta ekintu ky'okubanza eki twine kukora n'okugira enteekateeka y'okwega. Hati, ahabwenki eki kiri kikuru?
+
+8
+00:00:56,370 --> 00:01:05,074
+Kwonka aha rubaju rumwe tekinorogye neigura emiryango mingi omu magara gaitu n'omurimo, kwonka aha rundi
+
+9
+00:01:05,874 --> 00:01:14,493
+Tekinorogye neebaasa kuba ey'okuhwa amaani, okukira munonga kompyuta omu miringo mingi. Nikishushana n'omuhanda gw'okutambura
+
+10
+00:01:15,553 --> 00:01:24,598
+Ekintu kikuru n'okutandikira aha muheru gw'orugyendo okakora orugyendo rwawe kuhika aha mutwe gwa rushozi.
+
+11
+00:01:24,598 --> 00:01:29,377
+Kwonka okukikora omu mitendera kandi tukahika aha.
+
+12
+00:01:30,998 --> 00:01:40,726
+Ekigyendererwa ekirikukurataho n'okumanyiira ebikwato ebiri omu maisho gaawe, okukira munonga ekihandiiko hamwe na mawusi.
+
+13
+00:01:41,126 --> 00:01:49,489
+Kwonka omu kutandika nikibaasa kureebeka nk'ekirikutiinisa okwega akaboodi, kwonka hariho ekiteiso
+
+14
+00:01:50,809 --> 00:01:55,076
+Yetegyereze aha bintu ebikuru A B C D n'ebindi.
+
+15
+00:01:57,849 --> 00:02:07,236
+Nitwija kwega ebishumuruzo ebindi omu vidiyo ezirikukurataho, kwonka obwahati ni ebishumuruzo by'enyuguta
+
+16
+00:02:08,316 --> 00:02:11,047
+Ekikwato ky'okukoresa n'ekyanguhi munonga
+
+17
+00:02:12,396 --> 00:02:19,564
+Okutwarira hamwe nikuba kurimu akabuto ka bumosho, akabuto ka buryo n'obumwe na wiihiri ya mawusi.
+
+18
+00:02:20,124 --> 00:02:27,975
+Kwonka ekigyendererwa ky'akamanyiso ka mawusi n'okutegyeka omushaija ogu orikwetwa akamanyiso
+
+19
+00:02:28,815 --> 00:02:32,484
+Ahu orikugyenda omu sikuriini yaawe nookoma ebintu ebitarikushushana
+
+20
+00:02:33,204 --> 00:02:40,713
+Hati ka tukitware aheeru kugyenda omu rugyendo rw'okushemererwa. Ka tugyezeho. Ka tutware ekikwato kyaitu
+
+21
+00:02:41,433 --> 00:02:53,209
+Yambuka ahansi omu mwanya gw'okurondamu kandi orareeba ngu akakondo kahindukire ekirikworeka ngu nitubaasa kuhandiika omu mwanya ogu
+
+22
+00:02:53,209 --> 00:03:02,852
+Kwonka omu kubanza twine kusharamu. N'ahabw'ekyo nituza kukoresa akakondo ka mouse aha bumosho tukakakwata kandi
+
+23
+00:03:03,732 --> 00:03:07,657
+Hati turiyo nituza kuta omu kihandiiko ekigambo edge
+
+24
+00:03:09,057 --> 00:03:11,190
+E D G D
+
+25
+00:03:11,190 --> 00:03:21,259
+Kandi ekyo nikireeta app erikwetwa Microsoft Edge. Hati hati tukozeseize ekibodi yaitu hamwe na mouse yaitu
+
+26
+00:03:21,779 --> 00:03:23,144
+Omurimo murungi
+
+27
+00:03:23,419 --> 00:03:26,150
+Hati ka tukozese kushwijuma desktop

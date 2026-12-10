@@ -1,0 +1,135 @@
+1
+00:00:02,740 --> 00:00:05,980
+How to start a computer.
+
+2
+00:00:05,980 --> 00:00:07,380
+Hi friends.
+
+3
+00:00:07,380 --> 00:00:10,880
+To work on a computer, you have to start a computer.
+
+4
+00:00:10,880 --> 00:00:15,980
+To start a computer, you have to follow some steps.
+
+5
+00:00:15,980 --> 00:00:16,980
+Step 1.
+
+6
+00:00:16,980 --> 00:00:21,020
+Switch on the main power supply button.
+
+7
+00:00:21,020 --> 00:00:22,220
+Step 2.
+
+8
+00:00:22,220 --> 00:00:25,620
+Switch on the UPS button.
+
+9
+00:00:25,620 --> 00:00:26,820
+Step 3.
+
+10
+00:00:26,820 --> 00:00:31,420
+Switch on the power supply button of the CPU.
+
+11
+00:00:31,420 --> 00:00:32,659
+Step 4.
+
+12
+00:00:32,659 --> 00:00:37,420
+Switch on the monitor button and wait for some time.
+
+13
+00:00:37,420 --> 00:00:41,740
+You will find a welcome screen of Windows.
+
+14
+00:00:41,740 --> 00:00:43,900
+Windows is an operating system.
+
+15
+00:00:43,900 --> 00:00:46,580
+It is a user-friendly software.
+
+16
+00:00:46,580 --> 00:00:52,540
+The first screen that appears on starting a computer is known as the desktop.
+
+17
+00:00:52,540 --> 00:00:57,940
+The desktop has many small pictures, known as the icons.
+
+18
+00:00:57,940 --> 00:01:03,740
+The thin bar, at the bottom of the desktop is called the task bar.
+
+19
+00:01:03,740 --> 00:01:07,180
+How to shut down a computer.
+
+20
+00:01:07,180 --> 00:01:13,100
+After your work is finished, you should always shut down the computer.
+
+21
+00:01:13,100 --> 00:01:14,100
+Step 1.
+
+22
+00:01:14,100 --> 00:01:17,300
+Click on the start button.
+
+23
+00:01:17,300 --> 00:01:18,460
+Step 2.
+
+24
+00:01:18,460 --> 00:01:21,300
+Click on the power button.
+
+25
+00:01:21,300 --> 00:01:22,460
+Step 3.
+
+26
+00:01:22,460 --> 00:01:27,900
+Click on the shutdown option, and wait for some time, till the computer turns off automatically.
+
+27
+00:01:28,900 --> 00:01:30,900
+Step 4.
+
+28
+00:01:30,900 --> 00:01:34,220
+Then switch off the monitor button.
+
+29
+00:01:34,220 --> 00:01:35,700
+Step 5.
+
+30
+00:01:35,700 --> 00:01:38,820
+Switch off the UPS button.
+
+31
+00:01:38,820 --> 00:01:40,260
+Step 6.
+
+32
+00:01:40,260 --> 00:01:44,060
+Switch off the main power supply button.
+
+33
+00:01:44,060 --> 00:01:49,180
+Switching off the main power supply button directly, without shutting down the computer,
+
+34
+00:01:49,180 --> 00:03:06,500
+can harm the computer.

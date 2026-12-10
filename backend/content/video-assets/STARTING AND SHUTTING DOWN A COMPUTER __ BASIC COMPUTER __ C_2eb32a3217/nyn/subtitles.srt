@@ -1,0 +1,135 @@
+1
+00:00:02,740 --> 00:00:04,788
+Oku okutandika kompyuta.
+
+2
+00:00:05,980 --> 00:00:07,601
+Mukama, abanywani.
+
+3
+00:00:07,601 --> 00:00:10,929
+Okukora aha kompyuta, oine kutandika kompyuta.
+
+4
+00:00:11,101 --> 00:00:15,453
+Kutandika kompyuta, oine kukuratira emitendera emwe.
+
+5
+00:00:16,201 --> 00:00:18,932
+Ekigyendererwa 1.
+
+6
+00:00:18,932 --> 00:00:22,089
+Kwata aha kashuuma k'okuhindura amashanyarazi.
+
+7
+00:00:22,972 --> 00:00:23,996
+Omutendera 2.
+
+8
+00:00:24,172 --> 00:00:26,305
+Kora aha batoon ya UPS.
+
+9
+00:00:27,572 --> 00:00:28,511
+Omutendera 3.
+
+10
+00:00:28,772 --> 00:00:32,783
+Kwata aha kashuuma ka puroguraamu ya CPU.
+
+11
+00:00:33,372 --> 00:00:34,055
+Omuringo 4.
+
+12
+00:00:34,612 --> 00:00:39,135
+Kwata aha kashuuma ka kompyuta otegyereze obwire bukye.
+
+13
+00:00:39,372 --> 00:00:43,639
+Noija kushanga ekishushani ky'okutangirira ekya Windows.
+
+14
+00:00:43,692 --> 00:00:46,252
+Windows n'ekyoma ky'okukoresa.
+
+15
+00:00:46,252 --> 00:00:49,068
+N'ekyoma ky'okukoresa ekirikwetegyerezibwa.
+
+16
+00:00:49,068 --> 00:00:56,151
+Ekishushani ky'okubanza ekirikureebeka waaba nootandika kompyuta nikimanywa nka desiki.
+
+17
+00:00:56,151 --> 00:01:02,124
+Ekyoma ky'okukoreraho kiine ebishushani bingi bikye, ebirikumanywa nka aikonu.
+
+18
+00:01:02,124 --> 00:01:07,244
+Akabokisi kakye, ahansi y'ekyoma kyawe nikyetwa akabokisi k'emirimo.
+
+19
+00:01:07,924 --> 00:01:10,143
+Oku okubaasa kwihaho kompyuta.
+
+20
+00:01:11,364 --> 00:01:15,289
+Ku murimo gwawe guraahwe, oshemereire kukinga kompyuta.
+
+21
+00:01:17,284 --> 00:01:21,039
+Ekigyendererwa 1.
+
+22
+00:01:21,039 --> 00:01:23,172
+Kanda aha buto y'okutandika.
+
+23
+00:01:24,239 --> 00:01:26,884
+Omutendera 2.
+
+24
+00:01:26,884 --> 00:01:29,785
+Kanda aha kicweka ky'amashanyarazi.
+
+25
+00:01:29,785 --> 00:01:30,724
+Omutendera 3.
+
+26
+00:01:30,945 --> 00:01:37,942
+Kanda aha kushazamu, reero otegyereze obwire bukye, kompyuta ebaase kwihaho yonka.
+
+27
+00:01:38,942 --> 00:01:40,905
+Omuringo 4.
+
+28
+00:01:40,942 --> 00:01:43,075
+Hanyuma zibira akabuto ka monitor.
+
+29
+00:01:44,262 --> 00:01:44,859
+Omuringo 5.
+
+30
+00:01:45,742 --> 00:01:52,910
+Zimya akabuto ka UPS.
+
+31
+00:01:52,910 --> 00:01:56,579
+Ekigyendererwa 6.
+
+32
+00:01:56,579 --> 00:01:59,395
+Zimya akabuto k'okuhindura amashanyarazi.
+
+33
+00:02:00,379 --> 00:02:05,499
+Okuzimya akabuto k'okuhindura amashanyarazi, otarikukinga kompyuta,
+
+34
+00:02:05,499 --> 00:02:07,462
+nikibaasa kushiisha kompyuta.

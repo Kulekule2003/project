@@ -603,12 +603,18 @@ function PublishedLessonPage({ currentPath, lessonId }) {
   }, [lessonId]);
 
   const content = lesson?.content?.[language] || lesson?.content?.en;
+  const quizLanguage = lesson?.content && Object.hasOwn(lesson.content, language) ? language : "en";
+  const lessonLanguages = [...new Set([
+    ...Object.keys(lesson?.content || {}),
+    ...Object.keys(lesson?.videoUrls || {}),
+  ])];
   const answeredCount = content?.quiz?.filter((_, index) =>
     quizAnswers[index] !== undefined,
   ).length ?? 0;
   const bestScore = quizResult?.bestScore || lesson?.quiz?.bestScore || null;
 
-  const hasVideo = Boolean(lesson?.videoUrl);
+  const selectedVideoUrl = lesson?.videoUrls?.[language] || lesson?.videoUrl;
+  const hasVideo = Boolean(selectedVideoUrl);
 
   function showSection(index) {
     setActiveSectionIndex(index);
@@ -663,7 +669,7 @@ function PublishedLessonPage({ currentPath, lessonId }) {
       }
       const result = await apiRequest(`/api/learner/lessons/${encodeURIComponent(lessonId)}/quiz-attempts`, {
         method: "POST",
-        body: { answers, language },
+        body: { answers, language: quizLanguage },
       });
       setQuizResult(result);
     } catch (requestError) {
@@ -843,7 +849,7 @@ function PublishedLessonPage({ currentPath, lessonId }) {
                     value={language}
                     onChange={(event) => setLanguage(event.target.value)}
                   >
-                    {Object.keys(lesson.content || {}).map((code) => (
+                    {lessonLanguages.map((code) => (
                       <option key={code} value={code}>{lessonLanguageName(code)}</option>
                     ))}
                   </select>
@@ -858,7 +864,7 @@ function PublishedLessonPage({ currentPath, lessonId }) {
                   ref={videoRef}
                   controls
                   preload="metadata"
-                  src={offlineVideoUrl || lesson.videoUrl}
+                  src={offlineVideoUrl || selectedVideoUrl}
                   aria-label={`${content.title} video`}
                   onLoadedMetadata={() => {
                     if (pendingSeekRef.current !== null && videoRef.current) {

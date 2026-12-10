@@ -13,6 +13,7 @@
     "test:sunbird": "node scripts/test-sunbird-translation.js",
     "db:migrate": "node src/migrate.js",
     "seed:content": "node scripts/seed-content.js",
+    "seed:video-lessons": "node scripts/seed-video-lessons.js",
     "seed:demo": "node scripts/seed-demo.js",
     "db:migrate:media": "node src/migrate-media-to-azure.js",
     "db:migrate:sqlite": "node src/migrate-sqlite.js",

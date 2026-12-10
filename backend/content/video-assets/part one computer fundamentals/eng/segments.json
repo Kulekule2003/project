@@ -1,0 +1,290 @@
+[
+  {
+    "id": 0,
+    "start": 0.0,
+    "end": 1.8,
+    "source_text": "Let's get started."
+  },
+  {
+    "id": 1,
+    "start": 1.8,
+    "end": 6.2,
+    "source_text": "So now let's begin by understanding the task bar."
+  },
+  {
+    "id": 2,
+    "start": 6.2,
+    "end": 12.8,
+    "source_text": "Now as we saw in our previous video, the task bar is this bar that runs along the bottom of our screen here."
+  },
+  {
+    "id": 3,
+    "start": 12.8,
+    "end": 13.96,
+    "source_text": "What's its purpose?"
+  },
+  {
+    "id": 4,
+    "start": 13.96,
+    "end": 17.72,
+    "source_text": "Well essentially it acts like the control center to our computer."
+  },
+  {
+    "id": 5,
+    "start": 17.72,
+    "end": 19.2,
+    "source_text": "Let's dig into it."
+  },
+  {
+    "id": 6,
+    "start": 19.2,
+    "end": 21.6,
+    "source_text": "On the left we see the start menu."
+  },
+  {
+    "id": 7,
+    "start": 21.6,
+    "end": 23.48,
+    "source_text": "If we left click that,"
+  },
+  {
+    "id": 8,
+    "start": 23.48,
+    "end": 25.52,
+    "source_text": "we see a number of different options here."
+  },
+  {
+    "id": 9,
+    "start": 25.52,
+    "end": 27.88,
+    "source_text": "But let's focus only on one"
+  },
+  {
+    "id": 10,
+    "start": 27.88,
+    "end": 28.92,
+    "source_text": "area"
+  },
+  {
+    "id": 11,
+    "start": 28.92,
+    "end": 29.92,
+    "source_text": "and that's here."
+  },
+  {
+    "id": 12,
+    "start": 29.92,
+    "end": 31.24,
+    "source_text": "The power button."
+  },
+  {
+    "id": 13,
+    "start": 31.24,
+    "end": 35.72,
+    "source_text": "So let's say that you would like to completely turn your computer off."
+  },
+  {
+    "id": 14,
+    "start": 35.72,
+    "end": 39.68,
+    "source_text": "If you click this button with the left mouse button,"
+  },
+  {
+    "id": 15,
+    "start": 39.68,
+    "end": 42.48,
+    "source_text": "then if you click shut down,"
+  },
+  {
+    "id": 16,
+    "start": 42.48,
+    "end": 45.92,
+    "source_text": "then that turns your computer completely off."
+  },
+  {
+    "id": 17,
+    "start": 45.92,
+    "end": 49.52,
+    "source_text": "These other three options are things that we'll learn about in the future, but for now,"
+  },
+  {
+    "id": 18,
+    "start": 49.52,
+    "end": 50.4,
+    "source_text": "shut down."
+  },
+  {
+    "id": 19,
+    "start": 50.4,
+    "end": 52.08,
+    "source_text": "Turn your computer off."
+  },
+  {
+    "id": 20,
+    "start": 52.08,
+    "end": 53.92,
+    "source_text": "Very important to know."
+  },
+  {
+    "id": 21,
+    "start": 53.92,
+    "end": 55.52,
+    "source_text": "So that's the start menu."
+  },
+  {
+    "id": 22,
+    "start": 55.52,
+    "end": 56.84,
+    "source_text": "To the right of that,"
+  },
+  {
+    "id": 23,
+    "start": 56.84,
+    "end": 59.88,
+    "source_text": "the search box, we used this a lot in our previous video."
+  },
+  {
+    "id": 24,
+    "start": 59.96,
+    "end": 62.88,
+    "source_text": "But essentially this is where we search for things."
+  },
+  {
+    "id": 25,
+    "start": 62.88,
+    "end": 66.84,
+    "source_text": "Now this icon to the right of the search box, this guy,"
+  },
+  {
+    "id": 26,
+    "start": 66.84,
+    "end": 68.72,
+    "source_text": "we're going to talk about him in the future."
+  },
+  {
+    "id": 27,
+    "start": 68.72,
+    "end": 73.12,
+    "source_text": "But let's focus on these next three icons."
+  },
+  {
+    "id": 28,
+    "start": 73.12,
+    "end": 76.44,
+    "source_text": "These two are two that I use just for this video."
+  },
+  {
+    "id": 29,
+    "start": 76.44,
+    "end": 79.36,
+    "source_text": "But these three are three that you'll probably see."
+  },
+  {
+    "id": 30,
+    "start": 79.36,
+    "end": 80.6,
+    "source_text": "What are they?"
+  },
+  {
+    "id": 31,
+    "start": 80.6,
+    "end": 85.4,
+    "source_text": "Essentially they are items that have been pinned to the task bar."
+  },
+  {
+    "id": 32,
+    "start": 85.4,
+    "end": 87.28,
+    "source_text": "Now what does that mean?"
+  },
+  {
+    "id": 33,
+    "start": 87.32,
+    "end": 92.68,
+    "source_text": "Let's say that there's an app that you use a lot, say Notepad."
+  },
+  {
+    "id": 34,
+    "start": 92.68,
+    "end": 95.76,
+    "source_text": "Now from the last video, in order to get to Notepad,"
+  },
+  {
+    "id": 35,
+    "start": 95.76,
+    "end": 98.04,
+    "source_text": "we had to type it out in the search box."
+  },
+  {
+    "id": 36,
+    "start": 98.04,
+    "end": 100.32,
+    "source_text": "We had to find it here, left click it,"
+  },
+  {
+    "id": 37,
+    "start": 100.32,
+    "end": 103.16,
+    "source_text": "and that's what would open Notepad."
+  },
+  {
+    "id": 38,
+    "start": 103.16,
+    "end": 104.88,
+    "source_text": "But there's an easier way."
+  },
+  {
+    "id": 39,
+    "start": 104.88,
+    "end": 107.24,
+    "source_text": "So let's search for Notepad again."
+  },
+  {
+    "id": 40,
+    "start": 107.24,
+    "end": 112.44,
+    "source_text": "And this time, if we hover over it and we right click it,"
+  },
+  {
+    "id": 41,
+    "start": 112.44,
+    "end": 116.48,
+    "source_text": "then we can put this option to work."
+  },
+  {
+    "id": 42,
+    "start": 116.48,
+    "end": 120.36,
+    "source_text": "Pin to task bar, left click it."
+  },
+  {
+    "id": 43,
+    "start": 120.36,
+    "end": 123.24,
+    "source_text": "And now you'll see that on your task bar,"
+  },
+  {
+    "id": 44,
+    "start": 123.24,
+    "end": 127.28,
+    "source_text": "the Notepad icon is now there all the time."
+  },
+  {
+    "id": 45,
+    "start": 127.28,
+    "end": 129.6,
+    "source_text": "All you have to do is left click it,"
+  },
+  {
+    "id": 46,
+    "start": 129.6,
+    "end": 131.84,
+    "source_text": "and Notepad opens up for you."
+  },
+  {
+    "id": 47,
+    "start": 131.84,
+    "end": 136.0,
+    "source_text": "So now that you understand the task bar a bit better,"
+  }
+]

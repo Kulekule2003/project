@@ -397,7 +397,13 @@ export function createApp({
   });
   const quizAttempts = createQuizAttempts(db.pool);
   registerClassRoutes(app, { db, auth, plans, invitations, notifications, quizAttempts });
-  registerLearnerLessonRoutes(app, { db, auth, quizAttempts, mediaStorage });
+  registerLearnerLessonRoutes(app, {
+    db,
+    auth,
+    quizAttempts,
+    mediaStorage,
+    r2PublicBaseUrl: config.cloudflareR2PublicBaseUrl,
+  });
   registerLessonReviewRoutes(app, { db, auth });
   registerDashboardRoutes(app, { db, auth });
   registerPublicCourseRoutes(app, { db });

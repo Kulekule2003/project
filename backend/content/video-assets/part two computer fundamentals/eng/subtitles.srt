@@ -1,0 +1,143 @@
+1
+00:00:00,000 --> 00:00:04,000
+Now that you understand the task bar a bit better,
+
+2
+00:00:04,000 --> 00:00:09,520
+next let's talk about how to manage these open apps or windows that you have.
+
+3
+00:00:09,520 --> 00:00:14,720
+So for instance, let's say that you've pinned notepad to the bottom of your task bar
+
+4
+00:00:14,720 --> 00:00:19,520
+and you left click it, you've opened it. Now what options do you have
+
+5
+00:00:19,520 --> 00:00:23,600
+in managing this screen here? Well if we look in the upper right hand corner
+
+6
+00:00:23,600 --> 00:00:28,560
+we have a few options. This icon here that looks like the dash
+
+7
+00:00:28,560 --> 00:00:32,000
+is the minimize button. If we left click that
+
+8
+00:00:32,000 --> 00:00:35,840
+then essentially what that does is it does not close out notepad
+
+9
+00:00:35,840 --> 00:00:41,280
+but essentially puts it in the background. Now if we open it again
+
+10
+00:00:41,280 --> 00:00:45,520
+it's back. Now let's say that we want to make this
+
+11
+00:00:45,520 --> 00:00:49,840
+window fill the entire screen. Make it bigger that's where this next icon
+
+12
+00:00:49,840 --> 00:00:53,440
+comes in. This is the maximize button. We left click that
+
+13
+00:00:53,440 --> 00:00:58,000
+and now notepad fills the entire screen. If we want it to return back to where it
+
+14
+00:00:58,000 --> 00:01:02,560
+was, just hit the icon again and there you go.
+
+15
+00:01:02,560 --> 00:01:06,400
+Now let's say that we're completely finished with our note in
+
+16
+00:01:06,400 --> 00:01:10,720
+notepad. That is where the X comes into play.
+
+17
+00:01:10,720 --> 00:01:14,480
+If we left click that, that completely closes notepad.
+
+18
+00:01:14,480 --> 00:01:18,880
+Now it's good to note at this point that in a lot of applications or programs
+
+19
+00:01:18,880 --> 00:01:22,160
+it will ask you if you want to save your progress
+
+20
+00:01:22,160 --> 00:01:26,400
+first before closing. It is always wise to do so
+
+21
+00:01:26,400 --> 00:01:29,520
+but that's something that we'll talk about in future videos
+
+22
+00:01:29,520 --> 00:01:34,480
+but for now with notepad we can easily click the left mouse button
+
+23
+00:01:34,480 --> 00:01:39,120
+and exit out of notepad. So now that you've got windows under control
+
+24
+00:01:39,120 --> 00:01:42,960
+let's uncover a hidden skill that gives you even more control.
+
+25
+00:01:42,960 --> 00:01:47,440
+The right click menu. If you go to your desktop here in this open area
+
+26
+00:01:47,440 --> 00:01:51,680
+and then you click the right mouse button it opens up the right click
+
+27
+00:01:51,680 --> 00:01:55,920
+menu. First let's say that you wanted to make these
+
+28
+00:01:55,920 --> 00:01:59,840
+icons on your desktop. Maybe a bit bigger. They're hard to see
+
+29
+00:01:59,840 --> 00:02:04,080
+so that's where if you hover over view and then
+
+30
+00:02:04,080 --> 00:02:11,360
+carefully hover over to the next box we can left click on large icons
+
+31
+00:02:11,360 --> 00:02:15,440
+and now the icons are much bigger. It's easier to see.
+
+32
+00:02:15,440 --> 00:02:20,240
+Or let's say that we want to put something new on the desktop. Say a new
+
+33
+00:02:20,240 --> 00:02:24,880
+folder. We can do that from the right menu too. If we right click
+
+34
+00:02:24,880 --> 00:02:31,280
+then hover down to new hover over. Let's left click on folder.
+
+35
+00:02:31,280 --> 00:02:35,680
+So now all from the right menu we've added a new folder
+
+36
+00:02:35,680 --> 00:02:44,400
+to the desktop.

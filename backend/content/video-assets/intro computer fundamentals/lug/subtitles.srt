@@ -1,0 +1,107 @@
+1
+00:00:06,320 --> 00:00:15,365
+Nze Ryan, ndi mukulembeze wo ku lugendo lw'ebyuma bya tekinologiya singa kompyuta zikuleetera okuwulira ng'otabuddwa oba nga wekubye mu mutwe.
+
+2
+00:00:16,205 --> 00:00:18,680
+Bambi manya nti toli wekka.
+
+3
+00:00:19,320 --> 00:00:25,379
+Oba ng'otandise omulimu omupya nga weetaaga okukolera ewaka oba oyagala kweyongera kwesiga.
+
+4
+00:00:25,619 --> 00:00:31,422
+Vidiyo eno ejja kukuyamba okukola ebintu mukaaga ebyangu okutandika okukozesa kompyuta.
+
+5
+00:00:31,942 --> 00:00:35,782
+Kale ka tutandike okutambula awamu mu mitendera egyo.
+
+6
+00:00:36,502 --> 00:00:39,233
+Kale wano kwe kutandika kwaffe okusooka.
+
+7
+00:00:39,233 --> 00:00:46,998
+Nga tonnakwata ku kompyuta ekintu kye tulina okusooka okukola kwe kubeera n'endowooza ey'okuyiga. Kati, lwaki kino kikulu?
+
+8
+00:00:47,838 --> 00:00:54,323
+Ku ludda olumu tekinologiya agulawo emiryango mingi mu bulamu bwaffe ne mu mirimu gyaffe, naye ku ludda olulala
+
+9
+00:00:55,123 --> 00:01:04,595
+Tekinologiya asobola okuba nga atabangula nnyo, ddala kompyuta mu ngeri nnyingi. Kiri ng’ekkubo ery’enjawulo
+
+10
+00:01:05,655 --> 00:01:11,458
+Ekintu ekikulu kwe kutandikira ku ntandikwa y'olugendo n'okukola okutuuka ku ntikko.
+
+11
+00:01:11,458 --> 00:01:15,981
+Naye okukikola mutendera ku mutendera era oluvannyuma tukituukako.
+
+12
+00:01:17,858 --> 00:01:24,173
+Ekiddako kwe kumanyiira ebikozesebwa ebiri mu maaso go nga okusingira ddala ekyuma ekikuba ku mpapula n'omusota.
+
+13
+00:01:24,573 --> 00:01:31,400
+Naye mu kusooka kiyinza okulabika nga ky'amaanyi okuyiga ekyuma ekikuba ku kompyuta, naye wano waliwo akakodyo.
+
+14
+00:01:32,720 --> 00:01:36,560
+Weerowooze ku nnukuta A B C D n'okweyongerayo.
+
+15
+00:01:39,760 --> 00:01:45,733
+Tujja kuyiga ebisumuluzo ebirala mu vidiyo ez'enjawulo, naye okumala kati bino byokka eby'ennukuta.
+
+16
+00:01:46,813 --> 00:01:49,970
+Emmese kyuma kya mangu nnyo okukozesa.
+
+17
+00:01:51,130 --> 00:01:58,469
+Ekisinga okubaawo kibaamu akabuto akalala ku kkono, akabuto akalala ku ddyo n'ebiseera ebimu omupiira gwa mmese.
+
+18
+00:01:59,029 --> 00:02:04,064
+Naye ekigendererwa kyonna eky'omusota kwe kulabirira omuntu ono ayitibwa cursor
+
+19
+00:02:05,759 --> 00:02:09,770
+Bw'otambula ku sikuliini yo, osobola okulonda ebintu eby'enjawulo.
+
+20
+00:02:10,490 --> 00:02:16,975
+Kale ka tugende okutambula nga tusanyuka. Ka tukoleko ku bintu ebyo. Ka tutwale ekikozesebwa kyaffe ne
+
+21
+00:02:17,695 --> 00:02:25,375
+Genda wansi mu kifo ky'okunoonyereza olabe nga ekikoloboze kikyuse, kino kiraga nti tusobola okuwandiika mu kitundu kino.
+
+22
+00:02:25,375 --> 00:02:31,519
+Naye okusooka tulina okukironda. Kale tugenda kukozesa akabuto ka mouse akakono era tukikube ku
+
+23
+00:02:32,399 --> 00:02:35,130
+Kati tugenda kuwandiika ekigambo edge.
+
+24
+00:02:37,319 --> 00:02:38,514
+E D G D
+
+25
+00:02:39,319 --> 00:02:46,060
+Era ekyo kituusa app eyitibwa Microsoft Edge. Kati kati tukozesezza ekibalo kyaffe n'omusajja gwaffe.
+
+26
+00:02:46,879 --> 00:02:48,244
+Okoze bulungi
+
+27
+00:02:48,519 --> 00:02:51,079
+Kati ka tubikozese okunoonyereza ku desktop

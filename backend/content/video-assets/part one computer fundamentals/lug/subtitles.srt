@@ -1,0 +1,191 @@
+1
+00:00:00,000 --> 00:00:01,195
+Ka tutandike.
+
+2
+00:00:01,800 --> 00:00:04,701
+Kati ka tutandike nga tutegeera akabaga k'emirimu.
+
+3
+00:00:06,200 --> 00:00:16,525
+Kati nga bwe twalaba mu vidiyo yaffe ey'edda, akabaga k'emirimu ke kabaga ako akatambula ku nkomerero wansi w'ekirawuli kyaffe wano.
+
+4
+00:00:16,525 --> 00:00:18,488
+Kigendererwa kyakyo kye ki?
+
+5
+00:00:18,488 --> 00:00:22,243
+Mu ngeri ey'omugaso kikola ng'ekifo ekikulembera kompyuta yaffe.
+
+6
+00:00:22,248 --> 00:00:24,125
+Tukole ku nsonga eno.
+
+7
+00:00:24,125 --> 00:00:26,258
+Ku kkono tulaba emmere y'okutandika.
+
+8
+00:00:26,525 --> 00:00:28,658
+Singa twaleka okukuba ku ekyo,
+
+9
+00:00:28,658 --> 00:00:31,218
+Tulaba ebintu eby'enjawulo bingi wano.
+
+10
+00:00:31,218 --> 00:00:33,522
+Naye ka tukube essira ku kimu kyokka.
+
+11
+00:00:33,578 --> 00:00:35,029
+ekitundu
+
+12
+00:00:35,029 --> 00:00:36,736
+Era kino kiri wano.
+
+13
+00:00:36,736 --> 00:00:38,443
+Akabuto ak'amaanyi.
+
+14
+00:00:38,443 --> 00:00:41,856
+Kati ka tugambe nti oyagala okuzikiza kompyuta yo ddala.
+
+15
+00:00:42,923 --> 00:00:46,507
+Bw'okuba ku button eno n'akabuto ka mmese akasooka,
+
+16
+00:00:46,883 --> 00:00:48,846
+olwo bw'okuba ku kuggalawo,
+
+17
+00:00:49,683 --> 00:00:53,352
+Kale ekyo kiggala kompyuta yo ddala.
+
+18
+00:00:53,352 --> 00:00:58,813
+Ebyo ebirala bisatu bye bintu bye tujja okuyiga mu biseera eby'omu maaso, naye kati,
+
+19
+00:00:58,813 --> 00:01:00,178
+Okuggalawo.
+
+20
+00:01:00,178 --> 00:01:01,970
+Zikiza kompyuta yo.
+
+21
+00:01:01,970 --> 00:01:03,591
+Kikulu nnyo okumanya.
+
+22
+00:01:03,810 --> 00:01:05,773
+Kale ekyo kye kitundu ekisooka.
+
+23
+00:01:05,773 --> 00:01:06,968
+Ku ddyo w'ekyo,
+
+24
+00:01:07,093 --> 00:01:11,616
+Akasanduuko k'okunoonyereza, twakakozesa nnyo mu vidiyo yaffe eyayita.
+
+25
+00:01:11,696 --> 00:01:15,280
+Naye okusingira ddala eno y'ensibuko gye tunoonyereza ebintu.
+
+26
+00:01:15,280 --> 00:01:19,973
+Kati akabonero kano ku ddyo w'akasanduuko k'okunoonya, omusajja ono,
+
+27
+00:01:19,973 --> 00:01:22,789
+Tugenda kwogera ku ye mu biseera eby'omu maaso.
+
+28
+00:01:22,789 --> 00:01:26,373
+Naye ka tukube ku bifaananyi ebisatu eby'okulabirako.
+
+29
+00:01:27,189 --> 00:01:30,688
+Bino ebibiri bye nkola okukozesa mu vidiyo eno yokka.
+
+30
+00:01:30,688 --> 00:01:33,419
+Naye bino ebisatu bye byo by'oyinza okulaba.
+
+31
+00:01:33,608 --> 00:01:35,059
+Biki bye biri?
+
+32
+00:01:35,059 --> 00:01:40,520
+Mu ngeri entuufu, bino bye bintu ebiba bisibiddwa ku task bar.
+
+33
+00:01:40,520 --> 00:01:42,312
+Kati ekyo kitegeeza ki?
+
+34
+00:01:42,440 --> 00:01:45,853
+Ka tugambe nti waliwo app gy'okozesa ennyo, nga Notepad.
+
+35
+00:01:47,800 --> 00:01:51,896
+Kati okuva ku vidiyo eyasembayo, okusobola okutuuka ku Notepad,
+
+36
+00:01:51,896 --> 00:01:55,139
+Twalina okukiwandiika mu kasanduuko k'okunoonyereza.
+
+37
+00:01:55,139 --> 00:01:58,040
+Twalina okukizuula wano, tukikube ku kkono,
+
+38
+00:01:58,040 --> 00:02:00,856
+Era ekyo kye kyandigguddewo Notepad.
+
+39
+00:02:00,880 --> 00:02:02,672
+Naye waliwo engeri eyangu.
+
+40
+00:02:02,672 --> 00:02:04,720
+Kale ka tunoonye Notepad nate.
+
+41
+00:02:05,032 --> 00:02:09,128
+Era ku luno, singa tukikubaako era ne tukikubako akakono akakadde,
+
+42
+00:02:10,232 --> 00:02:12,963
+Kati tuyinza okuteeka ekintu kino mu nkola.
+
+43
+00:02:14,272 --> 00:02:16,832
+Pin ku task bar, okikube ku kkono.
+
+44
+00:02:18,152 --> 00:02:21,821
+Kati ojja kulaba ekyo ku task bar yo,
+
+45
+00:02:21,821 --> 00:02:24,722
+Akabonero ka Notepad kati kaliwo buli kiseera.
+
+46
+00:02:25,861 --> 00:02:29,018
+Byonna by'olina okukola kwe kukikuba ku mukono ogwa kkono.
+
+47
+00:02:29,018 --> 00:02:31,151
+Era Notepad n'ekuggulirawo.
+
+48
+00:02:31,258 --> 00:02:34,415
+Kati nga kati otegedde akabaga ka task bar bulungi,

@@ -2,6 +2,37 @@ import { canTeachLesson } from "../class-lessons.js";
 import { canOpenLesson, hideQuizAnswers, scoreQuiz } from "../learner-lessons.js";
 import { SUNBIRD_TARGET_LANGUAGES } from "../providers/sunbird-translate.js";
 import { createSessionGuard, handleRouteError, httpError } from "./access.js";
+import fs from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const VIDEO_ASSETS_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../content/video-assets");
+const SOURCE_LANGUAGE_FOLDERS = Object.freeze({ en: "eng", lg: "lug", ach: "ach", nyn: "nyn" });
+
+function toWebVtt(srt) {
+  const cues = srt.replace(/^\uFEFF/, "").trim().replace(/\r/g, "");
+  return `WEBVTT\n\n${cues.replace(/(\d{2}:\d{2}:\d{2}),(\d{3})/g, "$1.$2")}\n`;
+}
+
+async function findRepositorySubtitle(pool, lessonId, language) {
+  const folder = SOURCE_LANGUAGE_FOLDERS[language];
+  if (!folder) return null;
+  const media = await pool.query(`
+    SELECT storage_key FROM lesson_media
+    WHERE lesson_id=$1 AND role='video' AND language=$2 AND approved_at IS NOT NULL
+    LIMIT 1
+  `, [lessonId, language]);
+  if (!media.rows.length) return null;
+  const parts = media.rows[0].storage_key.split("/");
+  if (parts.length !== 4 || parts[0] !== "videos" || parts[2] !== folder
+      || parts.some((part) => !part || part === "." || part === ".." || part.includes("\\"))) return null;
+  try {
+    return toWebVtt(await fs.readFile(path.join(VIDEO_ASSETS_DIR, parts[1], folder, "subtitles.srt"), "utf8"));
+  } catch (error) {
+    if (error.code === "ENOENT") return null;
+    throw error;
+  }
+}
 
 function pipeMedia(stream, response, next) {
   stream.once("error", (error) => {
@@ -11,7 +42,13 @@ function pipeMedia(stream, response, next) {
   stream.pipe(response);
 }
 
-export function registerLearnerLessonRoutes(app, { db, auth, quizAttempts, mediaStorage }) {
+function r2ObjectUrl(baseUrl, key) {
+  const base = new URL(baseUrl);
+  const encodedKey = key.split("/").map(encodeURIComponent).join("/");
+  return `${base.href.replace(/\/$/, "")}/${encodedKey}`;
+}
+
+export function registerLearnerLessonRoutes(app, { db, auth, quizAttempts, mediaStorage, r2PublicBaseUrl = "" }) {
   const requireSession = createSessionGuard(auth);
 
   // Sends 401/404 itself and returns null when the learner cannot open the lesson.
@@ -124,6 +161,18 @@ export function registerLearnerLessonRoutes(app, { db, auth, quizAttempts, media
         "SELECT version FROM lesson_versions WHERE id=$1",
         [lesson.published_lesson_version_id],
       );
+      const videoAssets = await db.pool.query(`
+        SELECT storage_key,language
+        FROM lesson_media
+        WHERE lesson_id=$1 AND role='video' AND approved_at IS NOT NULL
+        ORDER BY approved_at DESC
+      `, [lesson.id]);
+      const videoUrls = {};
+      for (const asset of videoAssets.rows) {
+        if (!videoUrls[asset.language]) {
+          videoUrls[asset.language] = `/api/learner/lessons/${encodeURIComponent(lesson.id)}/video?language=${encodeURIComponent(asset.language)}`;
+        }
+      }
       response.json({
         lesson: {
           id: lesson.id,
@@ -135,6 +184,7 @@ export function registerLearnerLessonRoutes(app, { db, auth, quizAttempts, media
           subtitles: lesson.subtitles,
           contentVersion: String(version.rows[0]?.version || "0"),
           videoUrl: lesson.video_storage_key || lesson.video_path ? `/api/learner/lessons/${lesson.id}/video` : null,
+          videoUrls,
           quiz: { bestScore: best, attemptCount: attempts.length },
           previousLesson,
           nextLesson,
@@ -195,6 +245,51 @@ export function registerLearnerLessonRoutes(app, { db, auth, quizAttempts, media
     try {
       const opened = await openLesson(request, response);
       if (!opened) return;
+      const requestedLanguage = typeof request.query.language === "string"
+        ? request.query.language
+        : null;
+      if (requestedLanguage) {
+        const selectedVideo = await db.pool.query(`
+          SELECT storage_key,content_type
+          FROM lesson_media
+          WHERE lesson_id=$1 AND role='video' AND language=$2 AND approved_at IS NOT NULL
+          LIMIT 1
+        `, [opened.lesson.id, requestedLanguage]);
+        if (selectedVideo.rows.length) {
+          const asset = selectedVideo.rows[0];
+          if (r2PublicBaseUrl) {
+            response.redirect(302, r2ObjectUrl(r2PublicBaseUrl, asset.storage_key));
+            return;
+          }
+          const properties = await mediaStorage.getProperties(asset.storage_key);
+          response.setHeader("Accept-Ranges", "bytes");
+          response.setHeader("Content-Type", asset.content_type || properties.contentType || "video/mp4");
+          const range = request.headers.range;
+          if (!range) {
+            response.setHeader("Content-Length", properties.sizeBytes);
+            const { stream } = await mediaStorage.openReadStream(asset.storage_key);
+            pipeMedia(stream, response, next);
+            return;
+          }
+          const match = /^bytes=(\d*)-(\d*)$/.exec(range);
+          if (!match) {
+            response.status(416).setHeader("Content-Range", `bytes */${properties.sizeBytes}`).end();
+            return;
+          }
+          const start = match[1] ? Number(match[1]) : 0;
+          const end = match[2] ? Math.min(Number(match[2]), properties.sizeBytes - 1) : properties.sizeBytes - 1;
+          if (!Number.isFinite(start) || start > end || start >= properties.sizeBytes) {
+            response.status(416).setHeader("Content-Range", `bytes */${properties.sizeBytes}`).end();
+            return;
+          }
+          response.status(206);
+          response.setHeader("Content-Range", `bytes ${start}-${end}/${properties.sizeBytes}`);
+          response.setHeader("Content-Length", end - start + 1);
+          const { stream } = await mediaStorage.openReadStream(asset.storage_key, { start, end });
+          pipeMedia(stream, response, next);
+          return;
+        }
+      }
       const videoKey = opened.lesson.video_path || opened.lesson.video_storage_key;
       if (!videoKey) {
         response.status(404).json({ error: "Published lesson media not found." });
@@ -256,11 +351,15 @@ export function registerLearnerLessonRoutes(app, { db, auth, quizAttempts, media
       const opened = await openLesson(request, response);
       if (!opened) return;
       const subtitle = opened.lesson.subtitles?.[request.params.language];
-      if (typeof subtitle !== "string") {
+      const repositorySubtitle = typeof subtitle === "string"
+        ? null
+        : await findRepositorySubtitle(db.pool, opened.lesson.id, request.params.language);
+      const selectedSubtitle = typeof subtitle === "string" ? subtitle : repositorySubtitle;
+      if (typeof selectedSubtitle !== "string") {
         response.status(404).json({ error: "Published subtitle track not found." });
         return;
       }
-      response.type("text/vtt").send(subtitle);
+      response.type("text/vtt").send(selectedSubtitle);
     } catch (error) {
       handleRouteError(error, response, next);
     }

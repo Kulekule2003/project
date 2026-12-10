@@ -79,23 +79,61 @@ delivery is claimed until an operator verifies it.
 `render.yaml` describes one free Render web service that serves both the
 website and the API, so sessions stay on one origin. The database is a free
 Neon Postgres. Free Render services block outgoing SMTP, so email goes through
-Brevo's HTTP API (`EMAIL_DELIVERY_MODE=brevo`).
+Brevo's HTTP API (`EMAIL_DELIVERY_MODE=brevo`). The learner site can play
+Cloudflare R2 videos through a public HTTPS custom domain or R2 public URL; it
+does not need R2 access keys because uploads are done in the Cloudflare
+dashboard. Set `CLOUDFLARE_R2_PUBLIC_BASE_URL` on the Render service to that
+base URL, without a trailing path such as `/videos`.
+
+For lesson videos, upload the contents of the workspace `r2-video-upload/`
+folder under the `videos/` prefix in bucket `yigatech`. Keep the lesson and
+language subfolders. For example, the English introduction video key becomes
+`videos/intro computer fundamentals/eng/tech-trail-one.mp4`. Add a lesson media
+record with `role: "video"`, the matching language code, and that exact key;
+mark it approved. Supported folder to app language codes are `eng` → `en`,
+`lug` → `lg`, `ach` → `ach`, and `nyn` → `nyn`. The platform admin media API
+accepts these records at `POST /api/v1/lessons/:lessonId/media`; include
+`contentType: "video/mp4"` and `approved: true`. The lesson must already exist
+and be published, and the request requires a platform admin session.
+
+Example request body:
+
+```json
+{
+  "role": "video",
+  "language": "en",
+  "storageKey": "videos/intro computer fundamentals/eng/tech-trail-one.mp4",
+  "mediaType": "video/mp4",
+  "contentType": "video/mp4",
+  "approved": true
+}
+```
+
+Subtitle and transcript files for the same lesson/language live in
+`backend/content/video-assets/`. When the corresponding approved R2 video key
+uses the `videos/<lesson-folder>/<language-folder>/<file>.mp4` layout, the
+learner subtitles route finds the matching GitHub-hosted SRT file and converts
+it to WebVTT for playback. Source metadata files are excluded because they
+contain local machine paths.
 
 1. In Neon, create a project in the Frankfurt region and copy its connection
    string with connection pooling turned off.
 2. In Brevo, add and confirm a sender email address, then create an API key
    under SMTP & API.
 3. In Render, choose New, Blueprint, pick this repository and fill in
-   `DATABASE_URL`, `BREVO_API_KEY`, `EMAIL_FROM` (the Brevo sender),
-   `DEMO_PASSWORD` and, for lesson generation, `GEMINI_API_KEY`.
+   `DATABASE_URL`, `BREVO_API_KEY`, `EMAIL_FROM` (the Brevo sender), and
+   `DEMO_PASSWORD`. After the first deploy, set
+   `CLOUDFLARE_R2_PUBLIC_BASE_URL` in the service environment and redeploy.
 
-Render's free plan cannot run Whisper, so the blueprint sets
-`TRANSCRIPTION_PROVIDER=gemini`. Uploaded videos are sent to Gemini for the
-transcript, using the same `GEMINI_API_KEY`, and deleted from Gemini once the
-transcript is back. On a laptop the default is still local Whisper.
+The Render blueprint does not require an AI API key for the learner course
+flow. The lesson generation pipeline is not provisioned for the free Render
+service. Existing written course content is seeded at startup.
 
-Each start runs the migrations, adds the course content and, when
-`DEMO_PASSWORD` is set, the demo accounts. Create the first platform admin
+Each start runs the migrations, adds the course content and R2 video lessons,
+and, when `DEMO_PASSWORD` is set, the demo accounts. Those accounts get a
+Digital Foundations demo class so learners can open the video lessons. The
+medium-plan learner login is `student1-medium@demo.example.org`; it uses the
+`DEMO_PASSWORD` configured on Render. Create the first platform admin
 with the generated `PLATFORM_BOOTSTRAP_TOKEN` from the service's Environment
 page:
 

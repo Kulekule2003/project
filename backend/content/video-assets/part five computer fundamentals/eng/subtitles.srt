@@ -1,0 +1,103 @@
+1
+00:00:00,000 --> 00:00:07,040
+that we created in the past. Well, let's go to the search box again. If we take
+
+2
+00:00:07,040 --> 00:00:12,780
+our mouse, go to the search box, and then type in a word from the name of our
+
+3
+00:00:12,780 --> 00:00:20,200
+document. So it was welcome to the trail. And there you go. Under best match, we
+
+4
+00:00:20,200 --> 00:00:26,920
+see our document. Welcome to the trail. If we highlight over that, left-click it.
+
+5
+00:00:26,920 --> 00:00:34,190
+Here's our document. Finally, let's take all this information and go to our
+
+6
+00:00:34,190 --> 00:00:39,870
+first website. How do we do that? Well, computers use what's called an Internet
+
+7
+00:00:39,870 --> 00:00:44,550
+browser to browse the Internet. Microsoft specifically uses what's called
+
+8
+00:00:44,550 --> 00:00:51,030
+Microsoft Edge. Now you can get to it in a few ways. For one, you could go down to
+
+9
+00:00:51,030 --> 00:00:57,750
+the search box and type in edge like we did earlier. And there it is. Or, and this
+
+10
+00:00:57,750 --> 00:01:02,950
+is the much easier way. On the desktop, there's a link for it in the upper left
+
+11
+00:01:02,950 --> 00:01:09,870
+hand corner. Simply click on it. But this time, double click. One, two. Real quick.
+
+12
+00:01:09,870 --> 00:01:17,790
+And it opens. So now, we are in the edge browser. You're going to see two
+
+13
+00:01:17,790 --> 00:01:22,670
+different boxes here. One that says search the web. And another one that says
+
+14
+00:01:22,670 --> 00:01:29,310
+search or enter web address. If we're wanting to go to a specific website, we
+
+15
+00:01:29,310 --> 00:01:37,190
+want to use this box right here to type in our web address. So let's go to
+
+16
+00:01:37,190 --> 00:01:48,590
+something simple. Let's say Google.com. So G-O-O-G-L-E dot or period. Com. C-O-M. Now, to go
+
+17
+00:01:48,590 --> 00:01:55,110
+there, we just hit the enter key. And there we go. We are now to our first
+
+18
+00:01:55,110 --> 00:02:02,670
+website. You did a great job. So what did we cover in this video? The first thing
+
+19
+00:02:02,670 --> 00:02:06,670
+we talked about was having that learning mindset, taking one step at a
+
+20
+00:02:06,670 --> 00:02:12,550
+time on the tech trail. The second thing, the keyboard and the mouse, how they act
+
+21
+00:02:12,550 --> 00:02:18,750
+like the steering wheel to our computer. Then the desktop. How it's like the front
+
+22
+00:02:18,750 --> 00:02:23,870
+door to the computer. It gets us to where we want to go. Then creating a file and
+
+23
+00:02:23,870 --> 00:02:28,870
+finding that same file on the desktop. And then finally, we wrapped it all together
+
+24
+00:02:28,870 --> 00:02:37,040
+by going to our first website. Today, in this video, we will keep moving forward
+
+25
+00:02:37,040 --> 00:02:41,480
+with six more simple steps to help you feel even more confident with the
+
+26
+00:02:41,480 --> 00:02:48,000
+computer. And remember, one step at a time. So let's get started.

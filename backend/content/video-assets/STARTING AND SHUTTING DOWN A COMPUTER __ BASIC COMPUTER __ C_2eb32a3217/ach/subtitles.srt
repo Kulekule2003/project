@@ -1,0 +1,135 @@
+1
+00:00:02,740 --> 00:00:04,703
+Kit me cako komputa.
+
+2
+00:00:05,980 --> 00:00:08,113
+Lurem, wutye nining?
+
+3
+00:00:08,113 --> 00:00:11,697
+Me tic ki komputa, omyero icak komputa.
+
+4
+00:00:11,697 --> 00:00:14,513
+Me cako komputa, omyero ilub yoo mogo.
+
+5
+00:00:16,797 --> 00:00:18,930
+Yoo me 1.
+
+6
+00:00:18,930 --> 00:00:21,149
+Yab buton me mac madit.
+
+7
+00:00:22,970 --> 00:00:24,847
+Yoo me 2.
+
+8
+00:00:24,847 --> 00:00:27,151
+Yab buton me UPS.
+
+9
+00:00:28,247 --> 00:00:30,039
+Yoo me 3.
+
+10
+00:00:30,039 --> 00:00:32,343
+Yab buton me mac pa CPU.
+
+11
+00:00:34,639 --> 00:00:36,004
+Yoo me 4.
+
+12
+00:00:36,004 --> 00:00:38,991
+Yab buton me monitor ki dong ikur pi kare mo.
+
+13
+00:00:40,764 --> 00:00:43,751
+Ibi nongo wang gin ma ki lwongo ni Windows.
+
+14
+00:00:45,084 --> 00:00:47,303
+Windows obedo yoo me tic.
+
+15
+00:00:47,303 --> 00:00:50,546
+Man obedo purugram ma yot me tic kwede.
+
+16
+00:00:50,546 --> 00:00:55,154
+Kama ki neno iye komputa ka icako tic kwede ki lwongo ni desktop.
+
+17
+00:00:56,506 --> 00:01:00,175
+Kompiuta tye ki cal matino mapol, ma kilwongo ni icon.
+
+18
+00:01:01,906 --> 00:01:05,661
+Bar matidi, ma tye piny i kompiuta kilwongo ni task bar.
+
+19
+00:01:07,706 --> 00:01:10,181
+Kit me juko tic pa komputa
+
+20
+00:01:11,146 --> 00:01:14,303
+Ka tic ni otum, omyero i juk komputa woko.
+
+21
+00:01:17,066 --> 00:01:18,687
+Yoo me 1.
+
+22
+00:01:18,687 --> 00:01:20,991
+Diyo i kom buton me cako.
+
+23
+00:01:21,887 --> 00:01:23,252
+Yoo me 2.
+
+24
+00:01:23,252 --> 00:01:25,215
+Dii i kom buton me mac.
+
+25
+00:01:26,092 --> 00:01:27,713
+Yoo me 3.
+
+26
+00:01:27,713 --> 00:01:34,710
+Dii i kom gin ma ki yero me juko tic, ki dong ikur pi kare mo, wang ma komputa ne ojuko tic pire kene.
+
+27
+00:01:35,710 --> 00:01:37,502
+Yoo me 4.
+
+28
+00:01:37,710 --> 00:01:40,185
+Ci i lok mac me monitor woko.
+
+29
+00:01:41,030 --> 00:01:42,907
+Yoo me 5.
+
+30
+00:01:42,907 --> 00:01:45,552
+Juk tic ki buton me UPS.
+
+31
+00:01:46,027 --> 00:01:48,075
+Yoo me 6.
+
+32
+00:01:48,075 --> 00:01:51,147
+Juk tic ki mac madit ma kelo mac.
+
+33
+00:01:51,875 --> 00:01:56,654
+Loko mac madit ma kelo mac atir, labongo juko tic pa komputa,
+
+34
+00:01:56,995 --> 00:01:59,043
+twero balo komputa.
